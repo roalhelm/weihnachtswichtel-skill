@@ -1,4 +1,6 @@
-# 🎄 Weihnachtswichtel-Skill · Christmas Elf Skill
+# Weihnachtswichtel-Skill: Wichtel-Ideen für jeden Tag · Christmas Elf Ideas
+
+![Weihnachtswichtel mit Wichtelbrief vor seiner Wichteltür im Schnee](assets/weihnachtswichtel-skill-wichtel-ideen.png)
 
 **[Deutsch](#deutsch) · [English](#english)**
 
@@ -7,6 +9,10 @@
 ## Deutsch
 
 Ein KI-Assistent, der euch hilft, einen Weihnachtswichtel zum Leben zu erwecken. Euer Kind wird im Advent jeden Morgen von etwas Neuem überrascht, und ihr braucht abends nur ein paar Minuten zum Aufbauen.
+
+Ihr sucht **Wichtel-Ideen** für jeden Tag, schnelle **Wichtel-Streiche**, einen fertigen **Wichtelbrief** oder Ideen rund um die **Wichteltür**? Der Skill plant eure ganze Wichtelzeit vom Einzug bis Heiligabend, passend zum Alter eures Kindes und zu dem, was ihr zu Hause habt. Kostenlos, für Claude, ChatGPT, Gemini und Copilot.
+
+![So funktioniert der Weihnachtswichtel-Skill: Interview, Geschichte, jeden Abend eine Wichtel-Idee, Steckbrief](assets/weihnachtswichtel-ideen-so-funktionierts.png)
 
 ### So funktioniert es
 
@@ -91,6 +97,10 @@ Wo es eigene Assistenten, Agenten oder „Anweisungen“ gibt, dort den Prompt-T
 ## English
 
 An AI assistant that helps you bring a Christmas elf to life. Your child wakes up to something new every morning of Advent, and you only need a few minutes each evening to set it up.
+
+Looking for **Christmas elf ideas** for every night, quick **elf pranks**, a ready-made **elf letter** or ideas for your **elf door**? The skill plans your whole elf season from arrival to Christmas Eve, tailored to your child's age and to what you have at home. Free, for Claude, ChatGPT, Gemini and Copilot.
+
+![How the Christmas Elf Skill works: interview, story, an elf idea every evening, profile](assets/christmas-elf-ideas-how-it-works.png)
 
 ### How it works
 
