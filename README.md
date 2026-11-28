@@ -66,7 +66,18 @@ Ohne Abo: Den Text einfach als erste Nachricht in einen neuen Chat einfügen.
 3. Den Inhalt von [`prompts/weihnachtswichtel-prompt-de.md`](prompts/weihnachtswichtel-prompt-de.md) in **Anweisungen** einfügen.
 4. **Speichern** und das Gem starten mit: „Ich möchte einen Weihnachtswichtel für mein Kind planen.“
 
-#### Andere KIs (Microsoft Copilot, Mistral Le Chat, Perplexity, …)
+#### Microsoft Copilot
+**Mit Arbeits- oder Schulkonto (Microsoft 365 Copilot):** Dort kann man einen eigenen Agenten bauen und mit Kollegen teilen.
+1. Copilot öffnen (z. B. in Teams oder unter m365.cloud.microsoft) und links auf **Agent erstellen** (bzw. **Agents → Neuer Agent**) klicken.
+2. Zum Reiter **Konfigurieren** wechseln.
+3. **Name:** z. B. „Weihnachtswichtel-Planer“. **Beschreibung:** „Plant jeden Tag eine Wichtel-Überraschung für dein Kind.“
+4. Den kompletten Inhalt von [`prompts/weihnachtswichtel-prompt-de.md`](prompts/weihnachtswichtel-prompt-de.md) in **Anweisungen** einfügen (der Text ist unter der Grenze von 8.000 Zeichen).
+5. Unter **Eingabeaufforderungen für den Einstieg** z. B. „Ich möchte einen Weihnachtswichtel für mein Kind planen.“ und „Was macht unser Wichtel heute Nacht?“ eintragen.
+6. **Erstellen** klicken. Über **Teilen** könnt ihr den Agenten Kollegen freigeben, sofern eure IT das erlaubt.
+
+**Mit privatem Konto (copilot.microsoft.com oder Copilot-App):** Hier gibt es keine eigenen Assistenten. Den Prompt-Text als erste Nachricht in einen neuen Chat einfügen und anhängen: „Bitte starte mit dem Interview.“ Für die nächsten Tage im selben Chat weitermachen oder den Steckbrief in einen neuen Chat einfügen.
+
+#### Andere KIs (Mistral Le Chat, Perplexity, …)
 Wo es eigene Assistenten, Agenten oder „Anweisungen“ gibt, dort den Prompt-Text einfügen. Sonst den Text als erste Nachricht in einen neuen Chat kopieren und am Ende anhängen: „Bitte starte mit dem Interview.“
 
 ### Tipps aus der Praxis
@@ -139,7 +150,18 @@ Without a paid plan: paste the text as the first message of a new chat.
 3. Paste the content of [`prompts/christmas-elf-prompt-en.md`](prompts/christmas-elf-prompt-en.md) into **Instructions**.
 4. **Save** and start the Gem with: "I'd like to plan a Christmas elf for my child."
 
-#### Other AIs (Microsoft Copilot, Mistral Le Chat, Perplexity, …)
+#### Microsoft Copilot
+**With a work or school account (Microsoft 365 Copilot):** you can build your own agent and share it with colleagues.
+1. Open Copilot (e.g. in Teams or at m365.cloud.microsoft) and click **Create agent** (or **Agents → New agent**) in the sidebar.
+2. Switch to the **Configure** tab.
+3. **Name:** e.g. "Christmas Elf Planner". **Description:** "Plans a daily elf surprise for your child."
+4. Paste the full content of [`prompts/christmas-elf-prompt-en.md`](prompts/christmas-elf-prompt-en.md) into **Instructions** (the text is below the 8,000-character limit).
+5. Under **Starter prompts**, add e.g. "I'd like to plan a Christmas elf for my child." and "What does our elf do tonight?"
+6. Click **Create**. Use **Share** to make the agent available to colleagues, if your IT allows it.
+
+**With a personal account (copilot.microsoft.com or the Copilot app):** there are no custom assistants here. Paste the prompt text as the first message of a new chat and add: "Please start with the interview." Continue in the same chat on the following days, or paste the profile into a new chat.
+
+#### Other AIs (Mistral Le Chat, Perplexity, …)
 Wherever there are custom assistants, agents or "instructions", paste the prompt text there. Otherwise paste the text as the first message of a new chat and add: "Please start with the interview."
 
 ### Practical tips
